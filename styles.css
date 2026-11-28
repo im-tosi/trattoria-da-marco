@@ -1,5 +1,10 @@
-.logo {
+footer {
 
-    max-width: 200px;
-    max-height: 200px;
+    display: inline-block;
+}
+.logo {
+    float: left;
+    margin-right: 20px;
+    max-width: 160px;
+    max-height: 160px;
 }
