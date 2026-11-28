@@ -8,3 +8,13 @@ footer {
     max-width: 160px;
     max-height: 160px;
 }
+
+.copyright-notice {
+
+    text-decoration: underline;
+}
+
+a {
+
+    color: rgb(163, 5, 5);
+}
