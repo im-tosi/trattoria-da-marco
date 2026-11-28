@@ -1,0 +1,17 @@
+nav {
+    background-color: lightgreen;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 50px;
+}
+
+nav a {
+    background-color: rgb(143, 204, 143);
+    text-decoration: none;
+    color: rgb(170, 170, 170);
+    align-content: center;
+}
+
+nav a:hover {
+    background-color: rgb(78, 141, 78);
+}
