@@ -20,7 +20,56 @@
             <a href="./galleria.html">Galleria</a>
             <a class="active-page" href="./contatti.html">Contatti</a>
         </nav>
+        <hr>
     </header>
+    <main>
+        <h2>Contatti</h2>
+        <section>
+            <h3>
+                Prenota un tavolo!
+            </h3>
+            <form class="reservation-form">
+                <div>
+                <label for="nome">Nome e Cognome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Es. Mario Rossi" required>
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="mario.rossi@esempio.it" required>
+                </div>
+
+                <div>
+                    <label for="telefono">Telefono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="+39 333 1234567">
+                </div>
+
+                <div>
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+
+                <div>
+                    <label for="ora">Ora:</label>
+                    <input type="time" id="ora" name="ora" required>
+                </div>
+
+                <div>
+                    <label for="persone">Numero di persone:</label>
+                    <input type="number" id="persone" name="persone" min="1" max="20" value="2" required>
+                </div>
+
+                <div>
+                    <label for="note">Note aggiuntive (allergie, preferenze):</label>
+                    <textarea id="note" name="note" rows="4" placeholder="Inserisci eventuali note..."></textarea>
+                </div>
+
+                <button type="submit">Prenota!</button>
+            </form>
+
+
+        </section>
+    </main>
     <footer>
         <hr>
         <img class="logo" src="../logo.jpg">
