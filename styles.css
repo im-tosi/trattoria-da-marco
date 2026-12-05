@@ -18,3 +18,30 @@ a {
 
     color: rgb(163, 5, 5);
 }
+
+a.active-page {
+
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(126, 5, 5);
+}
+
+.header-name-container {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 15px;
+
+}
+
+.logo-header {
+    margin-right: 30px;
+    max-width: 80px;
+    max-height: 80px;
+
+}
+
+.title-header {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 3rem;
+    margin-bottom: 0px;
+}
