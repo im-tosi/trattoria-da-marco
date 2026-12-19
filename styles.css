@@ -14,18 +14,10 @@ align-content: center;
     margin-bottom: 18px;
 }
 .section1 {
-<<<<<<< HEAD
-    background-color: rgba(211, 149, 120, 0.589);
-    border: 2px solid;
-    padding: 13px;
-    border-radius: 6px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-=======
     background-color: rgba(218, 210, 193, 0.562);
     border: 2px solid;
     padding: 3px;
     border-radius: 4px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: justify;
->>>>>>> 7a74a3a4f3bb4fb1d273335657b140cd5d898d3b
 }
