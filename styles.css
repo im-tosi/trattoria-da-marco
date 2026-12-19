@@ -1,4 +1,6 @@
-
+body {
+    width: 900px;
+}
 .img-container {
 align-content: center;
   text-align: center;
@@ -7,13 +9,14 @@ align-content: center;
 .Title {
     background-color: rgba(236, 125, 74, 0.733);
     border: 2px solid;
-    padding: 10px;
+    padding: 11px;
     border-radius: 6px;
+    margin-bottom: 18px;
 }
 .section1 {
     background-color: rgba(211, 149, 120, 0.589);
     border: 2px solid;
-    padding: 3px;
+    padding: 13px;
     border-radius: 6px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
