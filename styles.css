@@ -1,19 +1,19 @@
-body {
+#chi-siamo {
     width: 900px;
     background-color: antiquewhite;
     padding: 19px;
     border:1px solid;
 }
 .img-container {
-align-content: center;
-  text-align: center;
+    align-content: center;
+    text-align: center;
     width: 100%;
     border: 12px solid;
     border-radius: 100px;
     background-color: aliceblue;
     
 }
-.Title {
+#chi-siamo.Title {
     background-color: rgba(236, 125, 74, 0.733);
     border: 2px solid;
     padding: 11px;
@@ -32,4 +32,125 @@ align-content: center;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: justify;
     background-color:rgb(241, 187, 121, 50%);
+}
+.title, .subtitle {
+    text-align: center;
+}
+
+.title {
+    font-size: 3em;
+}
+
+.insieme{
+                display: inline-block;
+}
+
+.galleria img {
+    max-width: 500px;
+    max-height: 500px;
+}
+
+.background {
+    
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid black;
+    width: 50rem;
+    align-content: center;
+    margin: auto;
+    border-radius: 40px;
+    border-left: 15px solid gray;
+    background: linear-gradient(90deg, #bbbeb4 0%, #e5e6e5 35%, #b4b4b4 100%);
+}
+
+.background ul {
+    list-style: none;
+}
+
+footer {
+
+    display: inline-block;
+}
+.logo {
+    float: left;
+    margin-right: 20px;
+    max-width: 160px;
+    max-height: 160px;
+}
+
+.copyright-notice {
+
+    text-decoration: underline;
+}
+
+a {
+
+    color: rgb(163, 5, 5);
+}
+
+a.active-page {
+
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(126, 5, 5);
+}
+
+.header-name-container {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 15px;
+
+}
+
+.logo-header {
+    margin-right: 30px;
+    max-width: 80px;
+    max-height: 80px;
+
+}
+
+.title-header {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 3rem;
+    margin-bottom: 0px;
+}
+
+footer {
+    width: 100%;
+}
+
+.reservation-form {
+    border: 4px solid black;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    font-size: 1.15rem;
+}
+
+.reservation-form div  {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+.reservation-form div input {
+    display: flex;
+}
+
+.reservation-form button {
+    margin-left: 20px;
+    width: 100px;
+    height: 40px;
+    background-color: cadetblue;
+    border-radius: 15px;
+}
+
+.reservation-form button:hover {
+    background-color: rgb(76, 121, 122);
 }
