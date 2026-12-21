@@ -203,9 +203,10 @@ footer {
     color: white;
     background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
+    min-width: 400px;
 }
 
-.intro, .piatti-speciali {
+.intro, .piatti-speciali, .info-orari {
     
     margin: 20px;
 }
@@ -231,4 +232,12 @@ footer {
     width: 100%;
     aspect-ratio: 1/1;
     object-fit: cover;
+}
+
+#home > h2 {
+    margin-left: 15px;
+}
+
+#home h2 {
+    font-size: 2rem;
 }
