@@ -168,24 +168,30 @@ footer {
     display: flex;
 }
 
-.reservation-form button {
+.reservation-form button, .intro button {
     margin-left: 20px;
+    font-size: 1.2rem;
     width: 100px;
     height: 40px;
     background-color: cadetblue;
     border-radius: 15px;
 }
 
-.reservation-form button:hover {
+.reservation-form button:hover, .intro button:hover {
     background-color: rgb(76, 121, 122);
 }
 
+.intro button {
+    margin: 20px; 
+    width: 150px;
+    height: 50px;
+}
 
 .hero {
     background-image: url("images/tigella.webp");
     background-size: cover;
     background-position: center;
-    height: 400px;
+    height: 450px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -197,4 +203,13 @@ footer {
     color: white;
     background-color: rgba(0, 0, 0, 0.5);
     padding: 20px;
+}
+
+.intro, .piatti-speciali {
+    
+    margin: 20px;
+}
+
+.intro {
+    text-align: center;
 }
