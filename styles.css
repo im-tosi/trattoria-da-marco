@@ -179,3 +179,22 @@ footer {
 .reservation-form button:hover {
     background-color: rgb(76, 121, 122);
 }
+
+
+.hero {
+    background-image: url("images/tigella.webp");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
