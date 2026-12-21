@@ -6,6 +6,15 @@
     font-size: 3em;
 }
 
+.insieme{
+                display: inline-block;
+}
+
+.galleria img {
+    max-width: 500px;
+    max-height: 500px;
+}
+
 .background {
     
     text-align: center;
