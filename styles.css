@@ -213,3 +213,22 @@ footer {
 .intro {
     text-align: center;
 }
+
+.piatti-speciali {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.piatti-speciali .highlight {
+    width: 300px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.piatti-speciali .highlight img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
